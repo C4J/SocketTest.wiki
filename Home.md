@@ -10,7 +10,7 @@ Control characters are represented in a text shorthand format so you can see the
 
 
 <img width="1010" alt="SocketTest_Client" src="https://github.com/C4J/SocketTest/assets/20553038/ff340338-9e24-47af-ae59-effd1182b3c9">
-
-
+<br>
+<br>
 
 <img width="1010" alt="SocketTest_Server" src="https://github.com/C4J/SocketTest/assets/20553038/42726746-4598-438c-b55a-ad3538817937">
