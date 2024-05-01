@@ -6,6 +6,8 @@ The concept behind the application is aid in the development of network applicat
 
 The software also has a proxy mode. You can tell the client module to connect to a network device, then start the server module and click on the proxy checkbox. You can then send your application's commands to the server and they will be forwarded to the client. You can see the conversation between the 2 devices in the message log windows.
 
+Control characters are represented in a text shorthand format so you can see them.
+
 
 <img width="1010" alt="SocketTest_Client" src="https://github.com/C4J/SocketTest/assets/20553038/ff340338-9e24-47af-ae59-effd1182b3c9">
 
