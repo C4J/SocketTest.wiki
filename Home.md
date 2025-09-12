@@ -1,3 +1,5 @@
+Wiki has moved to https://wiki.commander4j.com/index.php?title=SocketTest
+
 SocketTest is a utility and can be used in a number of different roles.
 
 It has a client module which allows you to make a TCP/IP socket connection to a network device. I also has a server module which can be used to act as a TCP/IP host and allow you to connect to it.
