@@ -10,13 +10,9 @@ The software also has a proxy mode. You can tell the client module to connect to
 
 Control characters are represented in a text shorthand format so you can see them.
 
-
-<img width="1010" alt="SocketTest_Client" src="https://github.com/C4J/SocketTest/assets/20553038/09ff013c-7fba-4032-a44d-685ba441f2d1">
 <img width="1030" height="750" alt="SocketTest_Client" src="https://github.com/user-attachments/assets/09c7f9d5-c092-406e-8a7f-f5ba25a853ef" />
 
 <br>
 <br>
-
-<img width="1010" alt="SocketTest_Server" src="https://github.com/C4J/SocketTest/assets/20553038/6de6f743-ec17-4a4c-ae95-9efbd7c2068f">
 
 <img width="1030" height="750" alt="SocketTest_Server" src="https://github.com/user-attachments/assets/16086626-5be4-46b2-ac2c-702eccdb6c3f" />
